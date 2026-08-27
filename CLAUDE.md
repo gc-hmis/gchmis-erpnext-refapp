@@ -44,5 +44,14 @@ if they alter core Sales Invoice / Stock / Item / Customer behaviour.
 
 ## Update contract
 
+> **⚠️ Governance-gated — workspace review rule.** This file is the cardinal
+> architecture and is **frozen in feature PRs**. Do **not** edit it inline when
+> you change code below — a reviewer flags any feature diff that touches
+> `CLAUDE.md`. When a change genuinely alters something here, land it in a
+> **separate, human-approved governance PR** that updates this file and
+> references the feature PR. See the workspace router `CLAUDE.md` →
+> *Cross-cutting rules* for the full rule.
+
+
 - Made an **unavoidable core ERPNext change** → document the reason and note it,
   and check whether `gchmis-frappe-apps` assumptions still hold.
