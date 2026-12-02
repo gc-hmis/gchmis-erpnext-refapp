@@ -1,5 +1,6 @@
 reviews:
   auto_review:
+    auto_incremental_review: true
     ignore_title_keywords:
       - "sync translations"
       - "update POT file"
